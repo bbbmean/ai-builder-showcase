@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light;
+  --ink: #18261e;
+  --muted: #4e6156;
+  --paper: #f8faf7;
+  --line: #d5dfd4;
+  --forest: #183b2d;
+  --mint: #e5eee4;
+  --bright: #bbedb6;
+  font-family: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.6; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #355bc0; outline-offset: 4px; }
+.skip { position: fixed; top: .5rem; left: .5rem; clip-path: inset(50%); background: #fff; padding: .5rem 1rem; z-index: 1; }
+.skip:focus { clip-path: none; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: .75rem 2rem; padding: 1rem max(1.4rem, calc((100% - 1080px)/2)); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.wordmark { text-decoration: none; font-weight: 740; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; font-size: .93rem; }
+nav a { text-decoration: none; color: var(--muted); }
+nav a:hover,.text-link:hover { color: #24623c; text-decoration: underline; }
+.page { width: min(1080px, calc(100% - 3rem)); margin: 0 auto; }
+.hero { padding-block: clamp(3.25rem, 8vw, 6.7rem) clamp(3rem, 6vw, 5rem); }
+.role { margin: 0 0 1rem; font-weight: 650; color: #336249; }
+h1,h2,h3 { margin: 0; line-height: 1.05; letter-spacing: -.04em; }
+h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 500; font-size: clamp(2.7rem, 7vw, 6rem); max-width: 17ch; }
+h2 { font-size: clamp(1.75rem, 4vw, 3rem); }
+h3 { font-size: 1.7rem; }
+p { margin: 0 0 1rem; }
+.intro { color: var(--muted); max-width: 50ch; margin: 1.4rem 0; font-size: 1.12rem; }
+.button { display: inline-block; padding: .7rem 1rem; border-radius: .25rem; font-weight: 650; text-decoration: none; }
+.primary { background: var(--forest); color: #fff; }
+.primary:hover { background: #235340; }
+.work { padding-bottom: 3.8rem; }
+.projects { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.3rem; }
+.project { min-width: 0; border: 1px solid var(--line); background: #fff; border-radius: .65rem; overflow: hidden; }
+.project-copy { padding: 1.3rem; }
+.project-copy p:not(.status) { margin-top: .8rem; color: var(--muted); }
+.status { margin: 0 0 .55rem; color: #35644a; font-size: .86rem; font-weight: 650; }
+.text-link { font-weight: 650; text-underline-offset: 4px; }
+.workflow-visual, .image-frame { min-height: 14rem; height: min(23vw, 17.8rem); overflow: hidden; }
+.workflow-visual { color: #f2f8f2; background: var(--forest); display: grid; align-content: center; gap: 1.15rem; padding: 1.3rem; }
+.visual-heading { font-size: 1.6rem; letter-spacing: -.04em; }
+.visual-chain { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
+.visual-chain span { font-size: .83rem; padding: .45rem .55rem; background: #274e3d; border: 1px solid #468061; border-radius: .25rem; }
+.visual-note { color: var(--bright); font-size: .88rem; }
+.visual-note span { display: inline-block; height: .55rem; width: .55rem; border-radius: 50%; margin-right: .35rem; background: var(--bright); }
+.image-frame { background: var(--mint); padding: .8rem .8rem 0; }
+.image-frame img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: .22rem .22rem 0 0; }
+.section-muted { background: var(--mint); }
+.detail-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.2fr); column-gap: clamp(1rem, 6vw, 4.3rem); row-gap: 1.2rem; padding-block: clamp(2rem, 6vw, 4rem); }
+.detail-intro > p:last-child { margin-top: .9rem; color: var(--muted); }
+.section-label { color: #366047; font-weight: 650; margin-bottom: .6rem; }
+.demo { padding: clamp(.8rem, 3vw, 1.4rem); background: #fff; border: 1px solid #cbdacb; border-radius: .55rem; }
+.demo-controls { display: flex; flex-wrap: wrap; gap: .45rem; }
+button { border: 1px solid #b4c7b6; padding: .5rem .67rem; border-radius: .24rem; background: #f9fcf8; font: inherit; font-size: .86rem; color: var(--forest); cursor: pointer; }
+button[aria-pressed=true] { color: #fff; background: var(--forest); border-color: var(--forest); }
+.demo-result { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .75rem; }
+dl { margin: 0 0 .7rem; display: grid; grid-template-columns: .75fr 1fr 1.3fr; column-gap: .6rem; }
+dt { color: var(--muted); font-size: .87rem; }
+dd { margin: 0; font-weight: 700; }
+.version { color: #245e36; }
+#event-note { margin: 0; color: var(--muted); }
+.simple-detail { border-bottom: 1px solid var(--line); }
+.simple-detail p:not(.section-label) { color: var(--muted); }
+summary { cursor: pointer; font-weight: 650; }
+details p { margin: .65rem 0 0; }
+.bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; color: var(--muted); padding-block: 1.5rem; font-size: .9rem; }
+@media (max-width: 720px) {
+  .wide { display: none; }
+  .projects,.detail-grid { grid-template-columns: 1fr; }
+  .page { width: calc(100% - 2.25rem); }
+  .workflow-visual, .image-frame { height: clamp(13rem, 54vw, 20rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* Local evidence additions retain the original v2 typography, colors and layout system. */
+.local-notice{background:var(--mint);padding:.6rem 1rem;text-align:center;font-size:.82rem;color:var(--forest)}
+.flagship{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr}.flagship .image-frame{height:auto;min-height:20rem}.flagship .image-frame img{object-fit:contain;height:auto;max-height:36rem}.media-note{font-size:.88rem;font-weight:600}
+.evidence-page{padding-block:3rem}.evidence-page>p:not(.section-label){margin-top:1rem;color:var(--muted)}.media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-block:1.5rem}.media-grid figure{margin:0;min-width:0}.media-grid h3{font-size:1.15rem;margin-bottom:.8rem}video{display:block;width:100%;max-height:32rem;background:var(--forest);border-radius:.5rem}figcaption{font-size:.82rem;color:var(--muted);margin-top:.6rem}.evidence-page details{margin-top:1rem;background:white;padding:1rem;border:1px solid var(--line);border-radius:.4rem}.evidence-page details img{display:block;width:100%;height:auto;margin-top:1rem}section{scroll-margin-top:1rem}p{overflow-wrap:anywhere}
+@media(max-width:720px){.flagship,.media-grid{grid-template-columns:1fr}.flagship .image-frame{min-height:0}.flagship .image-frame img{max-height:29rem}.local-notice{font-size:.8rem}}
+
+/* Minimal showcase: reuse the established portfolio design. */
+.career-capture{margin:0;max-width:390px;justify-self:center}.career-capture img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem}.career-capture figcaption{margin-top:.7rem}.flagship .workflow-visual{height:auto;min-height:17rem}
